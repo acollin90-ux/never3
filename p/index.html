@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Never3 · Programme</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .open {
+    display: block; text-align: center; text-decoration: none;
+    background: #8f6fe8; color: #121016; font-weight: 800;
+    padding: 16px; border-radius: 14px; margin: 28px 0 12px;
+  }
+  .hint { color: #9a96a3; font-size: 15px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+<h1>Never3</h1>
+<div id="ok" hidden>
+  <p id="intro"></p>
+  <p><strong id="name"></strong></p>
+  <a id="open" class="open" href="#"></a>
+  <p id="how" class="hint"></p>
+  <p id="beta" class="hint"></p>
+</div>
+<p id="bad" hidden></p>
+</main>
+<script>
+// Import d'un programme sur mesure (Q0) : le bouton ouvre l'app par
+// never3://import?id=<uuid>. L'app télécharge elle-même <uuid>.json, ici.
+// La page n'envoie rien : elle lit seulement le nom du programme.
+(function () {
+  // Lien public de la bêta TestFlight, à remplir quand il existe.
+  var TESTFLIGHT = 'https://testflight.apple.com/join/kRutpztF';
+  var fr = (navigator.language || 'fr').toLowerCase().indexOf('fr') === 0;
+  var t = fr ? {
+    intro: 'On t’a envoyé un programme d’entraînement pour l’app Never3 :',
+    open: 'Ouvrir dans Never3',
+    how: 'L’iPhone demande « Ouvrir dans Never3 ? » : touche Ouvrir. L’app te demande ensuite de confirmer l’import.',
+    beta: 'Pas encore l’app ? ',
+    betaLink: 'Rejoindre la bêta',
+    betaAsk: 'Pas encore l’app ? Demande le lien de la bêta à la personne qui t’a envoyé ce programme.',
+    bad: 'Ce lien est incomplet. Demande un nouveau lien à la personne qui te l’a envoyé.',
+    title: 'Never3 · Programme'
+  } : {
+    intro: 'You were sent a training program for the Never3 app:',
+    open: 'Open in Never3',
+    how: 'Your iPhone asks “Open in Never3?”: tap Open. The app then asks you to confirm the import.',
+    beta: 'Don’t have the app yet? ',
+    betaLink: 'Join the beta',
+    betaAsk: 'Don’t have the app yet? Ask the person who sent you this program for the beta link.',
+    bad: 'This link is incomplete. Ask the person who sent it for a new link.',
+    title: 'Never3 · Program'
+  };
+  document.documentElement.lang = fr ? 'fr' : 'en';
+  document.title = t.title;
+  var id = (new URLSearchParams(location.search).get('id') || '').toLowerCase();
+  var valid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(id);
+  if (!valid) {
+    var bad = document.getElementById('bad');
+    bad.textContent = t.bad;
+    bad.hidden = false;
+    return;
+  }
+  document.getElementById('intro').textContent = t.intro;
+  var open = document.getElementById('open');
+  open.textContent = t.open;
+  open.href = 'never3://import?id=' + id;
+  document.getElementById('how').textContent = t.how;
+  var beta = document.getElementById('beta');
+  if (TESTFLIGHT) {
+    beta.textContent = t.beta;
+    var a = document.createElement('a');
+    a.href = TESTFLIGHT;
+    a.textContent = t.betaLink;
+    beta.appendChild(a);
+  } else {
+    beta.textContent = t.betaAsk;
+  }
+  document.getElementById('ok').hidden = false;
+  fetch(id + '.json').then(function (r) {
+    return r.ok ? r.json() : null;
+  }).then(function (program) {
+    if (program && typeof program.name === 'string') {
+      document.getElementById('name').textContent = program.name;
+    }
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>
