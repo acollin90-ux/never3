@@ -2,7 +2,7 @@
  "formatVersion": 1,
  "id": "haut-du-corps",
  "name": "Haut du corps",
- "version": "1.1",
+ "version": "1.2",
  "source": "Programme sur mesure, 8 semaines",
  "repeat": true,
  "modes": [
@@ -37,7 +37,7 @@
    "mechanic": "rpe",
    "label": "Reps en réserve",
    "where": "Tous les exercices",
-   "what": "Garder 2 reps en réserve (3 la première semaine).",
+   "what": "Garder 2 reps en réserve (3 à la première séance d'un mouvement).",
    "approximation": "Note de fin d'exercice à 7 ou plus ; en dessous, l'app demande s'il restait 2 reps."
   },
   {
@@ -62,8 +62,9 @@
    },
    {
     "key": "dips-3",
-    "name": "DIPS LESTÉS",
-    "instruction": "Même mouvement avec le gilet. Le lest s'ajoute ici."
+    "name": "DIPS AU GILET",
+    "instruction": "Même mouvement avec le gilet. Choisis son poids : il reviendra la prochaine fois.",
+    "ballast": "required"
    }
   ],
   "pompes": [
@@ -80,7 +81,8 @@
    {
     "key": "pompes-3",
     "name": "POMPES AU GILET",
-    "instruction": "Pompes avec le gilet, mains au sol, corps gainé. Le lest s'ajoute ici."
+    "instruction": "Pompes avec le gilet, mains au sol, corps gainé. Choisis son poids : il reviendra la prochaine fois.",
+    "ballast": "required"
    }
   ],
   "abdos": [
@@ -97,7 +99,8 @@
    {
     "key": "abdos-3",
     "name": "RELEVÉS DE JAMBES LESTÉS",
-    "instruction": "Même mouvement avec les chevilles lestées, bas du dos collé au sol. Le lest s'ajoute ici."
+    "instruction": "Même mouvement avec les chevilles lestées, bas du dos collé au sol. Choisis leur poids, les deux ensemble : il reviendra la prochaine fois.",
+    "ballast": "required"
    }
   ],
   "planche": [
@@ -109,7 +112,8 @@
    {
     "key": "planche-2",
     "name": "PLANCHE AU GILET",
-    "instruction": "Même position avec le gilet. Le lest s'ajoute ici."
+    "instruction": "Même position avec le gilet. Choisis son poids : il reviendra la prochaine fois.",
+    "ballast": "required"
    }
   ]
  },
@@ -141,8 +145,8 @@
      "name": "DÉVELOPPÉ COUCHÉ",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -153,7 +157,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -165,12 +172,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -201,8 +208,8 @@
      "name": "ÉLÉVATIONS LATÉRALES",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -237,8 +244,8 @@
      "name": "BARRE AU FRONT (EZ)",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -270,7 +277,7 @@
      "name": "DIPS",
      "role": "accessory",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
+     "cue": "Descends en 3 s • 2 reps en réserve",
      "sets": 3,
      "reps": 6,
      "load": {
@@ -285,7 +292,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -316,7 +323,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -357,8 +364,8 @@
      "name": "ROWING BARRE",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -369,6 +376,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -385,8 +393,8 @@
      "name": "ROWING HALTÈRE",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -422,8 +430,8 @@
      "name": "OISEAU",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -434,7 +442,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -453,8 +462,8 @@
      "name": "CURL BARRE EZ",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -465,6 +474,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -482,8 +492,8 @@
      "name": "CURL MARTEAU",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -517,8 +527,8 @@
      "name": "PULL-OVER HALTÈRE",
      "role": "accessory",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -529,8 +539,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -548,7 +560,7 @@
      "name": "RELEVÉS DE JAMBES AU SOL",
      "role": "accessory",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
+     "cue": "Descends en 3 s • 2 reps en réserve",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -563,7 +575,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -602,8 +614,8 @@
      "name": "DÉVELOPPÉ MILITAIRE",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -614,6 +626,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -630,8 +643,8 @@
      "name": "ÉLÉVATIONS LATÉRALES",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -662,24 +675,59 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 4,
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "light": {
+       "feelingBelow": 5,
+       "sets": 2,
+       "percent": 10
+      }
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -696,18 +744,19 @@
      "name": "SOULEVÉ DE TERRE ROUMAIN",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -725,8 +774,8 @@
      "name": "MOLLETS DEBOUT",
      "role": "accessory",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -737,7 +786,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -771,7 +822,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -812,8 +863,8 @@
      "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -844,8 +895,8 @@
      "name": "ROWING HALTÈRE",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -881,8 +932,8 @@
      "name": "CURL HALTÈRES",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -893,9 +944,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -913,8 +965,8 @@
      "name": "EXTENSION TRICEPS HALTÈRE",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • Première fois : monte à chaque série, jusqu'à 3 reps en réserve",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -925,8 +977,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -944,8 +998,8 @@
      "name": "CURL MARTEAU",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -980,8 +1034,8 @@
      "name": "BARRE AU FRONT (EZ)",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -1014,8 +1068,8 @@
      "name": "ÉLÉVATIONS LATÉRALES",
      "role": "accessory",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -1051,7 +1105,7 @@
      "name": "RELEVÉS DE JAMBES AU SOL",
      "role": "accessory",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
+     "cue": "Descends en 3 s • 2 reps en réserve",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -1066,7 +1120,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -1104,7 +1158,7 @@
      "name": "DIPS",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
+     "cue": "Descends en 3 s • 2 reps en réserve",
      "sets": 4,
      "reps": 6,
      "load": {
@@ -1119,7 +1173,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -1134,7 +1188,7 @@
      "name": "POMPES",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
+     "cue": "Descends en 3 s • 2 reps en réserve",
      "sets": 4,
      "reps": 10,
      "load": {
@@ -1149,7 +1203,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -1164,7 +1218,7 @@
      "name": "RELEVÉS DE JAMBES AU SOL",
      "role": "secondary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
+     "cue": "Descends en 3 s • 2 reps en réserve",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -1179,7 +1233,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -1208,7 +1262,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -1248,8 +1302,8 @@
      "name": "DÉVELOPPÉ COUCHÉ",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -1260,7 +1314,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -1272,12 +1329,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -1309,7 +1366,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -1345,7 +1402,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -1392,7 +1449,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -1423,7 +1480,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -1465,7 +1522,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -1476,6 +1533,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -1493,7 +1551,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -1530,7 +1588,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -1541,7 +1599,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -1561,7 +1620,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -1572,6 +1631,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -1590,7 +1650,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -1625,7 +1685,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -1636,8 +1696,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -1670,7 +1732,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -1710,7 +1772,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -1721,6 +1783,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -1738,7 +1801,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -1769,24 +1832,59 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 4,
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "light": {
+       "feelingBelow": 5,
+       "sets": 2,
+       "percent": 10
+      }
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -1804,17 +1902,18 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -1833,7 +1932,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -1844,7 +1943,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -1878,7 +1979,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -1920,7 +2021,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -1952,7 +2053,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -1989,7 +2090,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -2000,9 +2101,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -2021,7 +2123,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -2032,8 +2134,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -2052,7 +2156,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -2088,7 +2192,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -2122,7 +2226,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -2173,7 +2277,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -2226,7 +2330,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -2256,7 +2360,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -2286,7 +2390,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -2315,7 +2419,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -2355,8 +2459,8 @@
      "name": "DÉVELOPPÉ COUCHÉ",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -2367,7 +2471,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -2379,12 +2486,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -2416,7 +2523,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -2452,7 +2559,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -2499,7 +2606,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -2530,7 +2637,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -2572,7 +2679,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -2583,6 +2690,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -2600,7 +2708,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -2637,7 +2745,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -2648,7 +2756,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -2668,7 +2777,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -2679,6 +2788,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -2697,7 +2807,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -2732,7 +2842,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -2743,8 +2853,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -2777,7 +2889,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -2817,7 +2929,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -2828,6 +2940,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -2845,7 +2958,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -2876,24 +2989,59 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 4,
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "light": {
+       "feelingBelow": 5,
+       "sets": 2,
+       "percent": 10
+      }
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -2911,17 +3059,18 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -2940,7 +3089,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -2951,7 +3100,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -2985,7 +3136,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -3027,7 +3178,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -3059,7 +3210,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -3096,7 +3247,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -3107,9 +3258,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -3128,7 +3280,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -3139,8 +3291,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -3159,7 +3313,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -3195,7 +3349,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -3229,7 +3383,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -3280,7 +3434,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -3333,7 +3487,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -3363,7 +3517,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -3393,7 +3547,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -3422,7 +3576,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -3463,7 +3617,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -3474,7 +3628,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -3482,12 +3639,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -3515,7 +3672,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -3547,7 +3704,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -3590,7 +3747,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "lightWeek": true
@@ -3617,7 +3774,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "lightWeek": true
@@ -3655,7 +3812,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -3666,6 +3823,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -3679,7 +3837,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -3712,7 +3870,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -3723,7 +3881,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -3739,7 +3898,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -3750,6 +3909,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -3764,7 +3924,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -3795,7 +3955,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 1,
      "reps": 10,
      "load": {
@@ -3806,8 +3966,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -3836,7 +3998,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "lightWeek": true
      },
@@ -3872,7 +4034,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -3883,6 +4045,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -3896,7 +4059,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -3923,24 +4086,55 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 3,
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 2,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "lightWeek": true
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • Semaine allégée",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 2,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -3954,17 +4148,18 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -3979,7 +4174,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -3990,7 +4185,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -4020,7 +4217,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "lightWeek": true
@@ -4058,7 +4255,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -4086,7 +4283,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -4119,7 +4316,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -4130,9 +4327,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -4147,7 +4345,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -4158,8 +4356,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -4174,7 +4374,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -4206,7 +4406,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -4236,7 +4436,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -4283,7 +4483,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "lightWeek": true
      },
@@ -4332,7 +4532,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "lightWeek": true
@@ -4358,7 +4558,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "lightWeek": true
@@ -4384,7 +4584,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "lightWeek": true
      }
@@ -4409,7 +4609,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "lightWeek": true
@@ -4445,8 +4645,8 @@
      "name": "DÉVELOPPÉ COUCHÉ",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -4457,7 +4657,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -4469,12 +4672,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -4506,7 +4709,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -4542,7 +4745,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -4589,7 +4792,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -4620,7 +4823,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -4662,7 +4865,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -4673,6 +4876,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -4690,7 +4894,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -4727,7 +4931,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -4738,7 +4942,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -4758,7 +4963,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -4769,6 +4974,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -4787,7 +4993,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -4822,7 +5028,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -4833,8 +5039,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -4867,7 +5075,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -4907,7 +5115,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -4918,6 +5126,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -4935,7 +5144,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -4966,24 +5175,59 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 4,
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "light": {
+       "feelingBelow": 5,
+       "sets": 2,
+       "percent": 10
+      }
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -5001,17 +5245,18 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -5030,7 +5275,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -5041,7 +5286,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -5075,7 +5322,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -5117,7 +5364,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -5149,7 +5396,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -5186,7 +5433,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -5197,9 +5444,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -5218,7 +5466,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -5229,8 +5477,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -5249,7 +5499,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -5285,7 +5535,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -5319,7 +5569,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -5370,7 +5620,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -5423,7 +5673,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -5453,7 +5703,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -5483,7 +5733,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -5512,7 +5762,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -5552,8 +5802,8 @@
      "name": "DÉVELOPPÉ COUCHÉ",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -5564,7 +5814,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -5576,12 +5829,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -5613,7 +5866,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -5649,7 +5902,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -5696,7 +5949,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -5727,7 +5980,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -5769,7 +6022,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -5780,6 +6033,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -5797,7 +6051,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -5834,7 +6088,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -5845,7 +6099,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -5865,7 +6120,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -5876,6 +6131,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -5894,7 +6150,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -5929,7 +6185,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -5940,8 +6196,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -5974,7 +6232,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -6014,7 +6272,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -6025,6 +6283,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -6042,7 +6301,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -6073,24 +6332,59 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 4,
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "light": {
+       "feelingBelow": 5,
+       "sets": 2,
+       "percent": 10
+      }
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -6108,17 +6402,18 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -6137,7 +6432,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -6148,7 +6443,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -6182,7 +6479,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -6224,7 +6521,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -6256,7 +6553,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -6293,7 +6590,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -6304,9 +6601,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -6325,7 +6623,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -6336,8 +6634,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -6356,7 +6656,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -6392,7 +6692,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -6426,7 +6726,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -6477,7 +6777,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -6530,7 +6830,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -6560,7 +6860,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -6590,7 +6890,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -6619,7 +6919,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -6659,8 +6959,8 @@
      "name": "DÉVELOPPÉ COUCHÉ",
      "role": "primary",
      "feedback": true,
-     "cue": "Descends en 3 s • 3 reps en réserve",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -6671,7 +6971,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -6683,12 +6986,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -6720,7 +7023,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -6756,7 +7059,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -6803,7 +7106,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -6834,7 +7137,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -6876,7 +7179,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -6887,6 +7190,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -6904,7 +7208,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -6941,7 +7245,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -6952,7 +7256,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -6972,7 +7277,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -6983,6 +7288,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -7001,7 +7307,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -7036,7 +7342,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -7047,8 +7353,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -7081,7 +7389,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -7121,7 +7429,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -7132,6 +7440,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -7149,7 +7458,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -7180,24 +7489,59 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 4,
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "light": {
+       "feelingBelow": 5,
+       "sets": 2,
+       "percent": 10
+      }
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • 2 reps en réserve",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 3,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -7215,17 +7559,18 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -7244,7 +7589,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -7255,7 +7600,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -7289,7 +7636,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -7331,7 +7678,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 4,
      "reps": 8,
      "load": {
@@ -7363,7 +7710,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -7400,7 +7747,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -7411,9 +7758,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -7432,7 +7780,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -7443,8 +7791,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -7463,7 +7813,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -7499,7 +7849,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 10,
      "load": {
@@ -7533,7 +7883,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • 2 reps en réserve • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 12,
      "load": {
@@ -7584,7 +7934,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -7637,7 +7987,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -7667,7 +8017,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "light": {
@@ -7697,7 +8047,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "light": {
        "feelingBelow": 5,
@@ -7726,7 +8076,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "light": {
@@ -7767,7 +8117,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Tu es seul : garde toujours 3 reps en réserve ici et ne tente jamais une rep dont tu doutes. Si tu veux pousser plus, fais-le aux haltères. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Règle les sécurités juste sous le niveau de ta poitrine et essaie-les à vide. Omoplates serrées et plaquées au banc, pieds au sol. Descends la barre vers le bas des pecs. Pour les sentir : pense à rapprocher les bras l'un de l'autre en poussant. Ne tente jamais une rep dont tu doutes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -7778,7 +8128,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
-       10
+       9,
+       10,
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -7786,12 +8139,12 @@
      }
     },
     {
-     "key": "developpe-halteres",
-     "name": "DÉVELOPPÉ COUCHÉ HALTÈRES",
+     "key": "developpe-incline",
+     "name": "DÉVELOPPÉ INCLINÉ HALTÈRES",
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Dossier relevé d'environ 30° : le haut des pecs et les épaules travaillent plus. Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse sans cogner les haltères. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -7819,7 +8172,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -7851,7 +8204,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -7894,7 +8247,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "lightWeek": true
@@ -7921,7 +8274,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "lightWeek": true
@@ -7959,7 +8312,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, genoux un peu pliés. Tire la barre vers le nombril et serre les omoplates 1 s. Si le dos s'arrondit, allège. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -7970,6 +8323,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -7983,7 +8337,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -8016,7 +8370,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Buste penché, dos plat, ouvre les bras sur les côtés. Sens l'arrière des épaules, pas le haut du dos. Reste léger. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -8027,7 +8381,8 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
        18,
        20
       ],
@@ -8043,7 +8398,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes collés au corps, ils ne bougent pas. Monte sans élan, serre le biceps 1 s en haut, descends lentement jusqu'à tendre les bras. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -8054,6 +8409,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -8068,7 +8424,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -8099,7 +8455,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, un haltère tenu à deux mains, bras presque tendus. Descends derrière la tête sans cambrer, ramène avec le dos. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 1,
      "reps": 10,
      "load": {
@@ -8110,8 +8466,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -8140,7 +8498,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "lightWeek": true
      },
@@ -8176,7 +8534,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Debout, fessiers et abdos serrés. Pousse la barre au-dessus de la tête, sans te pencher en arrière ni t'aider des jambes. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -8187,6 +8545,7 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -8200,7 +8559,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -8227,24 +8586,55 @@
      "ramp": false
     },
     {
-     "key": "module-jambes",
-     "name": "MODULE JAMBES",
+     "key": "extension-jambes",
+     "name": "EXTENSION DE JAMBES",
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Le mouvement que permet ton module : tendre ou plier les jambes. Garde le même d'une séance à l'autre. Marque 1 s en fin de mouvement, sans à-coup. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
-     "sets": 3,
+     "instruction": "Assis sur le module. Tends les jambes, marque 1 s en haut, redescends lentement. Au maximum de la tige : garde la charge et marque 2 s en haut. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 2,
      "reps": 10,
      "load": {
       "free": true
      },
-     "rest": 75,
+     "rest": 60,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        10,
        12,
-       15
+       14,
+       16,
+       18,
+       20
+      ],
+      "increment": 2.5,
+      "check": "Propre, lent, avec encore 2 reps en réserve ?",
+      "lightWeek": true
+     },
+     "ramp": false
+    },
+    {
+     "key": "curl-jambes",
+     "name": "CURL JAMBES (ISCHIOS)",
+     "role": "primary",
+     "feedback": true,
+     "cue": "Descends en 3 s • Semaine allégée",
+     "instruction": "Allongé sur le ventre. Ramène les talons vers les fesses, hanches collées au banc, redescends lentement. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
+     "sets": 2,
+     "reps": 10,
+     "load": {
+      "free": true
+     },
+     "rest": 60,
+     "progression": {
+      "rule": "doubleProgression",
+      "steps": [
+       10,
+       11,
+       12,
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -8258,17 +8648,18 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Une série légère d'abord",
-     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Genoux un peu pliés, pousse les hanches en arrière, barre contre les cuisses, dos plat. Arrête la descente quand l'arrière des cuisses tire. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
       "free": true
      },
-     "rest": 120,
+     "rest": 90,
      "progression": {
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10
       ],
       "increment": 2.5,
@@ -8283,7 +8674,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Un haltère dans chaque main, avant des pieds sur une marche stable. Monte haut, 1 s en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -8294,7 +8685,9 @@
       "rule": "doubleProgression",
       "steps": [
        12,
-       15,
+       14,
+       16,
+       18,
        20
       ],
       "increment": 2.5,
@@ -8324,7 +8717,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "lightWeek": true
@@ -8362,7 +8755,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Omoplates serrées, descends jusqu'à sentir les pecs s'étirer, puis pousse en rapprochant les haltères sans les cogner. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 3,
      "reps": 8,
      "load": {
@@ -8390,7 +8783,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Une main et un genou sur le banc, dos plat. Tire le coude vers la hanche, comme pour le ranger dans ta poche arrière : c'est le dos qui travaille, pas le biceps. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -8423,7 +8816,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Les deux bras ensemble, paumes vers l'avant, coudes fixes. Serre le biceps en haut, descends lentement. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 8,
      "load": {
@@ -8434,9 +8827,10 @@
       "rule": "doubleProgression",
       "steps": [
        8,
+       9,
        10,
-       12,
-       14
+       11,
+       12
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -8451,7 +8845,7 @@
      "role": "primary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Assis, un haltère tenu à deux mains derrière la tête. Coudes serrés, ils ne bougent pas. Tends les bras sans cambrer. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -8462,8 +8856,10 @@
       "rule": "doubleProgression",
       "steps": [
        10,
+       11,
        12,
-       15
+       13,
+       14
       ],
       "increment": 2.5,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
@@ -8478,7 +8874,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Paumes face à face, coudes collés au corps, sans balancer le buste. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -8510,7 +8906,7 @@
      "role": "secondary",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée",
-     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Allongé sur le banc, seuls les avant-bras bougent. Les coudes restent fixes et pointent vers le plafond. Descends vers le haut du front. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 10,
      "load": {
@@ -8540,7 +8936,7 @@
      "role": "accessory",
      "feedback": true,
      "cue": "Descends en 3 s • Semaine allégée • Charge par haltère",
-     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : choisis une charge qui te laisse 3 reps en réserve.",
+     "instruction": "Coudes un peu pliés, monte jusqu'à hauteur d'épaules en menant avec les coudes. Si les épaules montent vers les oreilles ou si tu prends de l'élan, c'est trop lourd. Note la charge d'un seul haltère. Première fois : commence léger et monte à chaque série, jusqu'à une charge qui te laisse 3 reps en réserve. L'app retient la plus lourde.",
      "sets": 2,
      "reps": 12,
      "load": {
@@ -8587,7 +8983,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "lightWeek": true
      },
@@ -8636,7 +9032,7 @@
        10
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "lightWeek": true
@@ -8662,7 +9058,7 @@
        16
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "step": 2,
       "lightWeek": true
@@ -8688,7 +9084,7 @@
        15
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Propre, lent, avec encore 2 reps en réserve ?",
       "lightWeek": true
      }
@@ -8713,7 +9109,7 @@
        60
       ],
       "topHits": 2,
-      "increment": 1,
+      "increment": 0,
       "check": "Position propre, avec de la marge ?",
       "step": 10,
       "lightWeek": true
