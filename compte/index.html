@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Never3 · Compte</title>
+<script>
+// Page d'arrivée du lien de confirmation envoyé par Supabase (« Site URL »).
+// L'adresse peut porter un jeton de connexion : on retient seulement si
+// Supabase annonce une réussite ou une erreur, puis on efface tout de suite
+// l'adresse. La page n'envoie, n'affiche et ne garde rien.
+var result = (function () {
+  var query = new URLSearchParams(location.search);
+  var hash = new URLSearchParams(location.hash.slice(1));
+  function has(key) { return query.has(key) || hash.has(key); }
+  var state = has('error') || has('error_code') ? 'error'
+    : has('code') || has('access_token') ? 'ok' : 'unknown';
+  if (location.search || location.hash) {
+    history.replaceState(null, '', location.pathname);
+  }
+  return state;
+})();
+</script>
+<link rel="stylesheet" href="../style.css">
+<style>
+  h2 { font-size: 24px; }
+  li { margin: 8px 0; }
+  .hint { color: #9a96a3; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Never3</h1>
+<h2 id="title">Ton compte Never3</h2>
+<p id="intro">Retourne dans l’app pour te connecter :</p>
+<ol>
+  <li id="step1">Ouvre Never3, puis <strong>Réglages › Compte</strong>.</li>
+  <li id="step2">Touche <strong>J’AI DÉJÀ UN COMPTE</strong>.</li>
+  <li id="step3">Entre le même e-mail et le même mot de passe qu’à l’inscription.</li>
+</ol>
+<p id="code" class="hint">Si l’app te demande encore un code, ferme cette fenêtre : tu n’en as pas besoin.</p>
+<p class="hint"><span id="help">Ça ne marche pas ?</span> <a href="mailto:a.collin90@gmail.com">a.collin90@gmail.com</a></p>
+</main>
+<script>
+(function () {
+  var fr = (navigator.language || 'fr').toLowerCase().indexOf('fr') === 0;
+  var t = fr ? {
+    title: {
+      ok: 'C’est bon, ton compte est confirmé',
+      error: 'Ce lien ne marche plus',
+      unknown: 'Ton compte Never3'
+    },
+    intro: {
+      ok: 'Il ne reste qu’à te connecter dans l’app :',
+      error: 'Il a expiré ou a déjà servi. Ton compte est peut-être déjà confirmé : essaie de te connecter dans l’app.',
+      unknown: 'Retourne dans l’app pour te connecter :'
+    }
+  } : {
+    title: {
+      ok: 'All set, your account is confirmed',
+      error: 'This link no longer works',
+      unknown: 'Your Never3 account'
+    },
+    intro: {
+      ok: 'All that’s left is to sign in to the app:',
+      error: 'It has expired or was already used. Your account may already be confirmed: try signing in to the app.',
+      unknown: 'Go back to the app to sign in:'
+    },
+    step1: 'Open Never3, then <strong>Settings › Account</strong>.',
+    step2: 'Tap <strong>I ALREADY HAVE AN ACCOUNT</strong>.',
+    step3: 'Enter the same email and password you signed up with.',
+    code: 'If the app still asks for a code, close that window: you don’t need one.',
+    help: 'Not working?'
+  };
+  document.documentElement.lang = fr ? 'fr' : 'en';
+  document.title = fr ? 'Never3 · Compte' : 'Never3 · Account';
+  document.getElementById('title').textContent = t.title[result];
+  document.getElementById('intro').textContent = t.intro[result];
+  // Textes fixes écrits ci-dessus, rien ne vient de l'adresse.
+  ['step1', 'step2', 'step3', 'code', 'help'].forEach(function (id) {
+    if (t[id]) document.getElementById(id).innerHTML = t[id];
+  });
+})();
+</script>
+</body>
+</html>
